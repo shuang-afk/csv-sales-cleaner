@@ -1,0 +1,21 @@
+Rows read: 20, kept: 18, duplicates removed: 2, invalid skipped: 0
+
+Total sales: 547.48
+
+Sales by product:
+  Backpack: 119.98
+  Desk Lamp: 140.00
+  Mug: 80.00
+  Notebook: 125.00
+  Pen: 82.50
+
+Sales by date:
+  2026-11-01: 52.50
+  2026-11-02: 57.00
+  2026-11-03: 42.50
+  2026-11-04: 46.00
+  2026-11-05: 82.50
+  2026-11-06: 71.99
+  2026-11-07: 83.99
+  2026-11-08: 53.00
+  2026-11-09: 58.00
